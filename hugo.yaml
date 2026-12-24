@@ -85,7 +85,7 @@ params:
     displayPoweredBy: false
   editURL:
     enable: true
-    base: "https://github.com/go-rouge/docs/edit/main/content/en"
+    base: "https://github.com/go-rouge/docs/edit/main/content"
 
 menu:
   main:
